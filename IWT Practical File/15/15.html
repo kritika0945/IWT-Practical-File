@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive News Portal</title>
+
+    <!-- Viewport Meta Tag -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        /* Basic Styling */
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #f2f2f2;
+        }
+
+        /* Header */
+        header {
+            background-color: darkblue;
+            color: white;
+            padding: 2vh 3vw;
+            text-align: center;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background-color: black;
+            padding: 1em;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 1em;
+        }
+
+        /* Main Container */
+        .container {
+            width: 90%;
+            margin: 2vh auto;
+            display: flex;
+            gap: 2%;
+        }
+
+        /* News Section */
+        .news {
+            background-color: white;
+            padding: 2%;
+            width: 70%;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            background-color: lightblue;
+            padding: 2%;
+            width: 30%;
+        }
+
+        /* News Image */
+        img {
+            width: 100%;
+            height: auto;
+        }
+
+        /* Tablet Breakpoint */
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+
+            .news, .sidebar {
+                width: 96%;
+            }
+        }
+
+        /* Mobile Breakpoint */
+        @media (max-width: 480px) {
+            header {
+                font-size: 14px;
+            }
+
+            nav a {
+                display: block;
+                margin: 10px;
+            }
+
+            .container {
+                width: 95%;
+            }
+
+            .news, .sidebar {
+                width: 96%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Daily News Portal</h1>
+        <p>Your Daily Source of Information</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">World</a>
+        <a href="#">Sports</a>
+        <a href="#">Technology</a>
+    </nav>
+
+    <div class="container">
+
+        <div class="news">
+            <h2>Latest News</h2>
+
+            <img src="https://images.openai.com/static-rsc-4/nGfQseoPf1VVGxTV2ZWG77MEtGkL2kDy6ATH32mRKganwExRU_Vf5Nk_3tJlPY6-Pn--JCATw70pjSnBQx-lQZlPf_ZB68hzZ_P6q0oDWwmnCY8B5ToxFYwFd-S3_H8V_L782Fw3wgbliYioO0XvpMuiHWfytLRpMrhdSUf9vzzNdygCO1mpZ-ETgWAkWOuT?purpose=fullsize"
+                 alt="Latest News">
+
+            <h3>Technology is Changing the World</h3>
+
+            <p>
+                Technology is growing rapidly and making
+                our lives easier. New inventions are changing
+                education, business and communication.
+            </p>
+
+            <h3>Sports News</h3>
+
+            <p>
+                Sports activities are becoming popular
+                among young people.
+            </p>
+        </div>
+
+        <div class="sidebar">
+            <h2>Trending News</h2>
+
+            <p>1. Latest Technology Updates</p>
+            <p>2. Cricket News</p>
+            <p>3. Education Updates</p>
+            <p>4. World News</p>
+        </div>
+
+    </div>
+
+</body>
+</html>

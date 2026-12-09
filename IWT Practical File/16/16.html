@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightgray;
+            text-align: center;
+            margin: 0;
+            padding: 30px;
+        }
+
+        /* Profile Card */
+        .card {
+            background-color: white;
+            width: 300px;
+            margin: auto;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        /* Pseudo-element ::before */
+        h1::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        /* Pseudo-element ::after */
+        h1::after {
+            content: " ★";
+            color: orange;
+        }
+
+        /* Pseudo-class :hover */
+        .card:hover {
+            background-color: lightyellow;
+        }
+
+        /* Pseudo-class :hover */
+        button:hover {
+            background-color: darkblue;
+            color: white;
+        }
+
+        /* Pseudo-class :active */
+        button:active {
+            background-color: red;
+        }
+
+        /* Pseudo-class :focus */
+        input:focus {
+            border: 2px solid blue;
+            outline: none;
+        }
+
+        input {
+            padding: 10px;
+            margin: 10px;
+        }
+
+        button {
+            background-color: skyblue;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+        /* Decorative content using ::after */
+        .name::after {
+            content: " ✓";
+            color: green;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+
+        <h1>Student Profile</h1>
+
+        <h2 class="name">Raghav Goyal</h2>
+
+        <p>Course: B.E. Computer Science</p>
+
+        <p>Year: First Year</p>
+
+        <input type="text" placeholder="Enter your name">
+
+        <br>
+
+        <button>Submit</button>
+
+    </div>
+
+</body>
+</html>

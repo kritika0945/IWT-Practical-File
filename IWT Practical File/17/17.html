@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Animated Product Website</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightgray;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Heading Animation */
+        h1 {
+            color: darkblue;
+            animation: slide 2s ease-in-out;
+        }
+
+        @keyframes slide {
+            from {
+                transform: translateX(-200px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        /* Product Card */
+        .card {
+            background-color: white;
+            width: 250px;
+            padding: 20px;
+            margin: 30px auto;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+
+            /* Transition */
+            transition: transform 0.5s, box-shadow 0.5s;
+        }
+
+        /* Card Transform */
+        .card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px gray;
+        }
+
+        /* Image Animation */
+        img {
+            width: 180px;
+            height: 180px;
+            transition: transform 0.5s;
+        }
+
+        img:hover {
+            transform: rotate(10deg) scale(1.1);
+        }
+
+        /* Button Styling */
+        button {
+            background-color: blue;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+
+            transition: background-color 0.5s,
+                        transform 0.5s;
+        }
+
+        /* Button Transform */
+        button:hover {
+            background-color: green;
+            transform: scale(1.1);
+        }
+
+        /* Button Animation */
+        button:active {
+            transform: scale(0.9);
+        }
+
+        /* Keyframe Animation */
+        .offer {
+            color: red;
+            animation: blink 1s infinite alternate;
+        }
+
+        @keyframes blink {
+            from {
+                opacity: 1;
+            }
+
+            to {
+                opacity: 0.3;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Welcome to My Store</h1>
+
+    <div class="card">
+
+        <img src="https://tse1.mm.bing.net/th/id/OIP.IrABiF-B1Ga5Puu3dVZc-wHaHa?r=0&w=800&h=800&rs=1&pid=ImgDetMain&o=7&rm=3"
+             alt="Smart Watch">
+
+        <h2>Smart Watch</h2>
+
+        <p>Latest Smart Watch with amazing features.</p>
+
+        <h3>Price: ₹1999</h3>
+
+        <h3 class="offer">Special Offer!</h3>
+
+        <button>Buy Now</button>
+
+    </div>
+
+</body>
+</html>

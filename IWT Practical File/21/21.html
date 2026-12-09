@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>College Event Website</title>
+
+    <style>
+        /* Basic Styling */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        /* Header */
+        header {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: black;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        /* Main Container */
+        .container {
+            width: 90%;
+            margin: 20px auto;
+        }
+
+        /* Event Cards */
+        .events {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            width: 300px;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 0 8px gray;
+        }
+
+        /* Optimized Images */
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+        }
+
+        h2 {
+            color: darkblue;
+        }
+
+        button {
+            background-color: green;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* Footer */
+        footer {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+        /* Tablet Screen */
+        @media (max-width: 768px) {
+            .card {
+                width: 45%;
+            }
+        }
+
+        /* Mobile Screen */
+        @media (max-width: 480px) {
+            nav a {
+                display: block;
+                margin: 10px;
+            }
+
+            .card {
+                width: 100%;
+            }
+
+            header {
+                font-size: 14px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>ABC College Events</h1>
+        <p>Explore Our College Activities</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#events">Events</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Events Section -->
+    <div class="container" id="home">
+
+        <h2 id="events">Upcoming Events</h2>
+
+        <div class="events">
+
+            <!-- Event 1 -->
+            <div class="card">
+
+                <img src="https://images.openai.com/static-rsc-4/71Y9apWhUV7OwWmITmDGDMRJaISAnJHYk43nbW7d4YJ1h39YH8haKfEDXw6Ws-hP9XGaKadb4gWBnl_XKf3yCu4oyLLHKtHW_AQexU5wolAd61CAPCQY82F2mr2yJmgkzX7kFfAucJXmWyraSbT06ky4dF0W6BF98ozKTuQF0yK-9aGL4wyUeAeMxtFqA1pH?purpose=fullsize"
+                     alt="Annual College Fest"
+                     loading="lazy">
+
+                <h2>Annual Fest</h2>
+
+                <p>Enjoy music, dance and cultural activities.</p>
+
+                <button>Register Now</button>
+
+            </div>
+
+            <!-- Event 2 -->
+            <div class="card">
+
+                <img src="https://images.openai.com/static-rsc-4/Ko8Hi67dA0COlPxSJB5REhcuvhCgjvvEXEIxvdoOWnvRF7LZYzeHVwP9JD8hlk6uMBgeT9m9ePHTZHtBc7kuaBRpVz73mIr9kvz0WbinOgXh6okko_TjwUmhHv7MvOLZU8cH0Mie8uhQcz7EFJb_FXmXF4rfvhbKsJZoLFsfZLGSJLkaTKzHHONURLV_KCTS?purpose=fullsize"
+                     alt="College Sports Day"
+                     loading="lazy">
+
+                <h2>Sports Day</h2>
+
+                <p>Participate in exciting sports competitions.</p>
+
+                <button>Register Now</button>
+
+            </div>
+
+            <!-- Event 3 -->
+            <div class="card">
+
+                <img src="https://images.openai.com/static-rsc-4/2C6eHHRVCB5_dEYYr0n28L9YSrbD7L6871o6-cRyeqGj-xHajgXD59CcWXhDaAGQjOSmCM5KsLLi01snpRpohljS18y1KUuGtlVQwzbNfdt4s-lMHh7dzhE_NmAUdmSE3m00LW7aWGeRVAYSdQFPpiZFjOVtsV1rKnP4X2zMzUpc_NXitqLI7qDn3Yn-5aJZ?purpose=fullsize"
+                     alt="Technology Event"
+                     loading="lazy">
+
+                <h2>Tech Event</h2>
+
+                <p>Show your technical and coding skills.</p>
+
+                <button>Register Now</button>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Contact -->
+    <div class="container" id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: events@abccollege.com</p>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 ABC College Events</p>
+    </footer>
+
+</body>
+</html>

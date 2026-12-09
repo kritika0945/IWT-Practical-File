@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Experiment 12 - Selectors & Specificity</title>
+    <style>
+        /* 1. Element Selector (applies to all body text - demonstrates Inheritance) */
+        body {
+            font-family: Arial, sans-serif;
+            color: #333333;
+            margin: 20px;
+        }
+
+        /* 2. ID Selector (# unique element) */
+        #profile-title {
+            color: #003366;
+            text-align: center;
+        }
+
+        /* 3. Class Selector (. shared styling) */
+        .card {
+            background-color: #f8f9fa;
+            border: 1px solid #ccc;
+            padding: 15px;
+            border-radius: 5px;
+        }
+
+        /* 4. Attribute Selector ([attribute]) */
+        input[type="text"] {
+            border: 2px solid #003366;
+            padding: 5px;
+        }
+
+        /* 5. Combined / Descendant Selector (div and p combined) */
+        div p {
+            font-size: 14px;
+            color: #666666;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 id="profile-title">Student Profile</h1>
+
+    <div class="card">
+        <h2>Kritika</h2>
+        <p>B.Sc. Computer Science - First Year</p>
+        <label>Enter Roll No:</label>
+        <input type="text" placeholder="Type here...">
+    </div>
+
+</body>
+</html>
